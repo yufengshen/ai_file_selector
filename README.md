@@ -1,4 +1,4 @@
-# AI文件选择器 🤖
+# AI文件选择器 - Gemini版 🤖
 
 一个基于自然语言查询的智能文件选择工具，能够根据你的意图从大量文件中选择最相关的文件。
 
@@ -22,11 +22,8 @@ pip install -r requirements.txt
 ### 2. 设置环境变量
 
 ```bash
-# 如果使用OpenAI
-export OPENAI_API_KEY="your-api-key-here"
+export GEMINI_API_KEY="your-api-key-here"
 
-# 如果使用本地模型（可选）
-export LITELLM_MODEL="ollama/llama3"
 ```
 
 ### 3. 基本使用
